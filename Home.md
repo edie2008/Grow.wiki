@@ -1,1 +1,1 @@
-https://github.com/edie2008/free-font/archive/master.zip
+https://codeload.github.com/edie2008/free-font/zip/master
